@@ -1,0 +1,14 @@
+{
+  "name": "grimoire-page-excerpt",
+  "version": "0.1.0",
+  "description": "Attach an explicitly selected webpage excerpt to exactly one model request.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "exports": "./src/index.ts",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node examples/one-turn.mjs"
+  }
+}
